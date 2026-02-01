@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WhatsApp Love Letter 💌</title>
+<style>
+  body {
+    font-family: 'Segoe UI', cursive;
+    background: #fff0f5;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+  }
+
+  .letter {
+    background: #ffe4e1;
+    padding: 20px 25px;
+    border-radius: 15px;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+
+  h2 {
+    color: #ff4d6d;
+  }
+
+  p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 10px 0;
+  }
+
+  .emoji-btn {
+    font-size: 28px;
+    margin: 5px;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+
+  .emoji-btn:hover {
+    transform: scale(1.3);
+  }
+
+  .message-box {
+    margin-top: 15px;
+    padding: 10px;
+    background: #fff;
+    border-radius: 12px;
+    color: #ff4d6d;
+    font-weight: bold;
+    min-height: 40px;
+  }
+</style>
+</head>
+<body>
+
+<div class="letter">
+  <h2>Hey Gagan 💌</h2>
+  <p>Click an emoji to reveal a secret love message 😘</p>
+
+  <div>
+    <span class="emoji-btn" onclick="showMsg(0)">😊</span>
+    <span class="emoji-btn" onclick="showMsg(1)">🥰</span>
+    <span class="emoji-btn" onclick="showMsg(2)">💖</span>
+  </div>
+
+  <div class="message-box" id="msgBox">
+    <!-- Message will appear here -->
+  </div>
+
+  <p>Always yours 🥰💖</p>
+</div>
+
+<script>
+  const messages = [
+    "Gagan, every time you smile 😊, my heart skips a beat 🥰",
+    "Thinking of you makes my day brighter 💛🥰",
+    "No matter where I am, I carry you in my heart 💖💌"
+  ];
+
+  function showMsg(index) {
+    document.getElementById('msgBox').innerText = messages[index];
+  }
+</script>
+
+</body>
+</html>
